@@ -212,6 +212,8 @@ Then open http://localhost:8000. Press `Ctrl + C` in the terminal to stop the se
 
 - `data/site.json → homepagePhoto` sets the homepage group photo, pixel dimensions, bilingual alt text and caption. The end-year party photo replaces the visible metrics panel. Stored statistics remain in `site.json` for reference. Publish student photographs only with written consent.
 
+- A seasonal holiday module in `assets/js/main.js` (and `.holiday-snow` / `.holiday-dock` in `assets/css/style.css`) adds falling snow (`<canvas>`) and a Web Audio API music-box rendition of "We Wish You a Merry Christmas" with bilingual play/pause and snow toggle buttons in the bottom-right corner. It uses no external files and respects `prefers-reduced-motion`.
+
 - All pages share an Apple-inspired design with the existing system sans fonts, light/dark palettes, generous spacing and a responsive navigation menu. The menu collapses at 1024 px. Keep content in the JSON files and UI/layout in `assets/js/main.js` and `assets/css/style.css`. Publication topic labels are translated in the UI while their stored tag keys remain stable.
 
 - Every page (`index.html`, `team.html`, `research.html`, `publications.html`, `gallery.html`, `news.html`, `contact.html`) is a thin shell. `assets/js/main.js` reads the JSON files and builds the content, in English or Traditional Chinese.

@@ -43,7 +43,10 @@
       'notfound.title': 'Page not found', 'notfound.text': 'Sorry, that page does not exist.', 'notfound.home': 'Go to the home page',
       'error.load': 'Sorry, this content could not be loaded. Please refresh the page.',
       'link.email': 'Email', 'link.orcid': 'ORCID', 'link.scholar': 'Google Scholar', 'link.linkedin': 'LinkedIn',
-      'link.github': 'GitHub', 'link.website': 'Website', 'link.doi': 'DOI'
+      'link.github': 'GitHub', 'link.website': 'Website', 'link.doi': 'DOI',
+      'holiday.label': 'Holiday controls', 'holiday.musicPlay': 'Play Merry Christmas', 'holiday.musicPause': 'Pause music',
+      'holiday.musicTitle': 'We Wish You a Merry Christmas', 'holiday.snowOn': 'Snow: On', 'holiday.snowOff': 'Snow: Off',
+      'holiday.snowLabel': 'Toggle falling snow'
     },
     zh: {
       skip: '跳至主要內容',
@@ -84,7 +87,10 @@
       'notfound.title': '找不到頁面', 'notfound.text': '抱歉，您要找的頁面不存在。', 'notfound.home': '回到首頁',
       'error.load': '抱歉，內容無法載入，請重新整理頁面。',
       'link.email': 'Email', 'link.orcid': 'ORCID', 'link.scholar': 'Google Scholar', 'link.linkedin': 'LinkedIn',
-      'link.github': 'GitHub', 'link.website': '個人網站', 'link.doi': 'DOI'
+      'link.github': 'GitHub', 'link.website': '個人網站', 'link.doi': 'DOI',
+      'holiday.label': '節慶效果控制', 'holiday.musicPlay': '播放聖誕歌', 'holiday.musicPause': '暫停音樂',
+      'holiday.musicTitle': '祝你聖誕快樂', 'holiday.snowOn': '下雪：開', 'holiday.snowOff': '下雪：關',
+      'holiday.snowLabel': '切換飄雪效果'
     }
   };
 
@@ -109,6 +115,9 @@
   var SVG_SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
   var SVG_MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
   var SVG_MENU = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
+  var SVG_MUSIC = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>';
+  var SVG_PAUSE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>';
+  var SVG_SNOW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M4.93 7.5l14.14 9M19.07 7.5l-14.14 9M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5"/></svg>';
 
   /* ---------------------------------------------------------------- state */
   var root = document.documentElement;
@@ -724,12 +733,305 @@
       applyLangAttrs();
       render().then(function () {
         el.classList.remove('is-switching');
+        if (holiday && holiday.updateLabels) holiday.updateLabels();
         var btn = document.getElementById('lang-btn');
         if (btn) btn.focus();
       });
     }, reduce ? 0 : 180);
   }
 
+  /* ---------------------------------------------------------------- seasonal holiday snow + Merry Christmas song */
+  var holiday = (function () {
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var snowPref = store.get('nems-snow');
+    var snowOn = snowPref ? snowPref === 'on' : !reduceMotion;
+    var musicPref = store.get('nems-music');
+    var musicWanted = musicPref !== 'off';
+    var musicPlaying = false;
+
+    var canvas = null;
+    var ctx2d = null;
+    var flakes = [];
+    var rafId = 0;
+
+    var audioCtx = null;
+    var masterGain = null;
+    var noteTimer = 0;
+    var stepIndex = 0;
+    var unlockBound = false;
+
+    var NOTES = {
+      G3: 196.00, A3: 220.00, B3: 246.94, C4: 261.63, D4: 293.66, E4: 329.63,
+      Fs4: 369.99, G4: 392.00, A4: 440.00, B4: 493.88, C5: 523.25, D5: 587.33
+    };
+    // "We Wish You a Merry Christmas" (traditional, public domain) in G major: [melody, beats, bass]
+    var SCORE = [
+      ['D4', 1, 'G3'],
+      ['G4', 1, 'G3'], ['G4', 0.5, null], ['A4', 0.5, null], ['G4', 0.5, null], ['Fs4', 0.5, null],
+      ['E4', 1, 'C4'], ['E4', 1, null], ['E4', 1, null],
+      ['A4', 1, 'A3'], ['A4', 0.5, null], ['B4', 0.5, null], ['A4', 0.5, null], ['G4', 0.5, null],
+      ['Fs4', 1, 'D4'], ['D4', 1, null], ['D4', 1, null],
+      ['B4', 1, 'B3'], ['B4', 0.5, null], ['C5', 0.5, null], ['B4', 0.5, null], ['A4', 0.5, null],
+      ['G4', 1, 'E4'], ['E4', 1, null], ['D4', 0.5, null], ['D4', 0.5, null],
+      ['E4', 1, 'C4'], ['A4', 1, 'D4'], ['Fs4', 1, null],
+      ['G4', 2, 'G3'], [null, 1, null],
+      ['D4', 1, 'G3'],
+      ['G4', 1, 'G3'], ['G4', 1, null], ['G4', 1, null],
+      ['Fs4', 2, 'D4'], ['Fs4', 1, null],
+      ['G4', 1, 'E4'], ['Fs4', 1, null], ['E4', 1, null],
+      ['D4', 2, 'D4'], ['A4', 1, null],
+      ['B4', 1, 'G3'], ['A4', 1, null], ['G4', 1, null],
+      ['D5', 1, 'D4'], ['D4', 1, null], ['D4', 0.5, null], ['D4', 0.5, null],
+      ['E4', 1, 'C4'], ['A4', 1, 'D4'], ['Fs4', 1, null],
+      ['G4', 2.5, 'G3'], [null, 1.5, null]
+    ];
+    var BEAT_MS = 450;
+
+    function isDarkTheme() {
+      var attr = root.getAttribute('data-theme');
+      if (attr === 'dark') return true;
+      if (attr === 'light') return false;
+      return !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    }
+
+    function sizeCanvas() {
+      if (!canvas) return;
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      var w = window.innerWidth;
+      var h = window.innerHeight;
+      canvas.width = Math.floor(w * dpr);
+      canvas.height = Math.floor(h * dpr);
+      ctx2d.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var target = w < 640 ? 34 : 56;
+      while (flakes.length < target) {
+        flakes.push({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          r: 1.5 + Math.random() * 2.8,
+          vy: 0.45 + Math.random() * 1.05,
+          vx: (Math.random() - 0.5) * 0.35,
+          phase: Math.random() * Math.PI * 2,
+          alpha: 0.35 + Math.random() * 0.45
+        });
+      }
+      if (flakes.length > target) flakes.length = target;
+    }
+
+    function drawSnow() {
+      if (!snowOn || !ctx2d) { rafId = 0; return; }
+      if (document.hidden) { rafId = requestAnimationFrame(drawSnow); return; }
+      var w = window.innerWidth;
+      var h = window.innerHeight;
+      var dark = isDarkTheme();
+      ctx2d.clearRect(0, 0, w, h);
+      for (var i = 0; i < flakes.length; i++) {
+        var f = flakes[i];
+        f.phase += 0.012;
+        f.y += f.vy;
+        f.x += f.vx + Math.sin(f.phase) * 0.35;
+        if (f.y > h + 8) { f.y = -8; f.x = Math.random() * w; }
+        if (f.x > w + 8) f.x = -8;
+        if (f.x < -8) f.x = w + 8;
+
+        ctx2d.beginPath();
+        ctx2d.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        if (dark) {
+          ctx2d.fillStyle = 'rgba(232, 245, 255, ' + f.alpha.toFixed(2) + ')';
+        } else {
+          ctx2d.fillStyle = 'rgba(116, 174, 190, ' + (f.alpha * 0.7).toFixed(2) + ')';
+        }
+        ctx2d.fill();
+      }
+      rafId = requestAnimationFrame(drawSnow);
+    }
+
+    function startSnow() {
+      if (!canvas) {
+        canvas = document.createElement('canvas');
+        canvas.className = 'holiday-snow';
+        canvas.setAttribute('aria-hidden', 'true');
+        document.body.appendChild(canvas);
+        ctx2d = canvas.getContext('2d');
+        sizeCanvas();
+        window.addEventListener('resize', sizeCanvas, { passive: true });
+      }
+      canvas.hidden = false;
+      if (!rafId) rafId = requestAnimationFrame(drawSnow);
+    }
+
+    function stopSnow() {
+      if (rafId) { cancelAnimationFrame(rafId); rafId = 0; }
+      if (ctx2d && canvas) ctx2d.clearRect(0, 0, window.innerWidth, window.innerHeight);
+      if (canvas) canvas.hidden = true;
+    }
+
+    function playChime(freq, durSec, gainPeak) {
+      if (!audioCtx || !masterGain || !freq) return;
+      var now = audioCtx.currentTime;
+      var osc1 = audioCtx.createOscillator();
+      var osc2 = audioCtx.createOscillator();
+      var env = audioCtx.createGain();
+      var overtone = audioCtx.createGain();
+
+      osc1.type = 'sine';
+      osc1.frequency.setValueAtTime(freq, now);
+      osc2.type = 'triangle';
+      osc2.frequency.setValueAtTime(freq * 2, now);
+
+      overtone.gain.setValueAtTime(0.16, now);
+      env.gain.setValueAtTime(0.0001, now);
+      env.gain.linearRampToValueAtTime(gainPeak, now + 0.015);
+      env.gain.exponentialRampToValueAtTime(0.0001, now + Math.max(durSec * 1.15, 0.25));
+
+      osc1.connect(env);
+      osc2.connect(overtone);
+      overtone.connect(env);
+      env.connect(masterGain);
+
+      osc1.start(now);
+      osc2.start(now);
+      osc1.stop(now + Math.max(durSec * 1.2, 0.3));
+      osc2.stop(now + Math.max(durSec * 1.2, 0.3));
+    }
+
+    function scheduleNextNote() {
+      if (!musicPlaying || !audioCtx || audioCtx.state !== 'running') return;
+      var item = SCORE[stepIndex % SCORE.length];
+      stepIndex = (stepIndex + 1) % SCORE.length;
+      var durSec = (item[1] * BEAT_MS) / 1000;
+      if (item[0] && NOTES[item[0]]) playChime(NOTES[item[0]], durSec, 0.45);
+      if (item[2] && NOTES[item[2]]) playChime(NOTES[item[2]], durSec * 1.4, 0.18);
+      noteTimer = setTimeout(scheduleNextNote, item[1] * BEAT_MS);
+    }
+
+    function ensureAudio() {
+      if (audioCtx) return audioCtx;
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      audioCtx = new AC();
+      masterGain = audioCtx.createGain();
+      masterGain.gain.setValueAtTime(0.16, audioCtx.currentTime);
+      masterGain.connect(audioCtx.destination);
+      return audioCtx;
+    }
+
+    function startMusic(isAutoAttempt) {
+      var ac = ensureAudio();
+      if (!ac) return;
+      var resumePromise = ac.state === 'suspended' ? ac.resume() : Promise.resolve();
+      resumePromise.then(function () {
+        if (ac.state !== 'running') {
+          if (isAutoAttempt) bindUnlockOnce();
+          updateLabels();
+          return;
+        }
+        unbindUnlock();
+        if (musicPlaying) return;
+        musicPlaying = true;
+        updateLabels();
+        scheduleNextNote();
+      }).catch(function () {
+        if (isAutoAttempt) bindUnlockOnce();
+        updateLabels();
+      });
+    }
+
+    function stopMusic() {
+      musicPlaying = false;
+      if (noteTimer) { clearTimeout(noteTimer); noteTimer = 0; }
+      if (audioCtx && audioCtx.state === 'running') {
+        audioCtx.suspend().catch(function () {});
+      }
+      updateLabels();
+    }
+
+    function onFirstGesture(e) {
+      var target = e && e.target;
+      if (target && target.closest && target.closest('#holiday-music-btn, #holiday-snow-btn')) return;
+      unbindUnlock();
+      if (musicWanted && !musicPlaying) startMusic(false);
+    }
+
+    function bindUnlockOnce() {
+      if (unlockBound || !musicWanted) return;
+      unlockBound = true;
+      document.addEventListener('pointerdown', onFirstGesture, { passive: true });
+      document.addEventListener('keydown', onFirstGesture, { passive: true });
+    }
+
+    function unbindUnlock() {
+      if (!unlockBound) return;
+      unlockBound = false;
+      document.removeEventListener('pointerdown', onFirstGesture);
+      document.removeEventListener('keydown', onFirstGesture);
+    }
+
+    function updateLabels() {
+      var dock = document.getElementById('holiday-dock');
+      var mBtn = document.getElementById('holiday-music-btn');
+      var sBtn = document.getElementById('holiday-snow-btn');
+      if (dock) dock.setAttribute('aria-label', ui('holiday.label'));
+      if (mBtn) {
+        mBtn.setAttribute('aria-pressed', String(musicPlaying));
+        mBtn.setAttribute('title', ui('holiday.musicTitle'));
+        mBtn.innerHTML = (musicPlaying ? SVG_PAUSE : SVG_MUSIC) + '<span>' +
+          esc(ui(musicPlaying ? 'holiday.musicPause' : 'holiday.musicPlay')) + '</span>';
+      }
+      if (sBtn) {
+        sBtn.setAttribute('aria-pressed', String(snowOn));
+        sBtn.setAttribute('aria-label', ui('holiday.snowLabel'));
+        sBtn.innerHTML = SVG_SNOW + '<span>' +
+          esc(ui(snowOn ? 'holiday.snowOn' : 'holiday.snowOff')) + '</span>';
+      }
+    }
+
+    function mountDock() {
+      if (document.getElementById('holiday-dock')) return;
+      var dock = document.createElement('div');
+      dock.id = 'holiday-dock';
+      dock.className = 'holiday-dock';
+      dock.setAttribute('role', 'region');
+      dock.innerHTML =
+        '<button type="button" class="holiday-btn" id="holiday-music-btn"></button>' +
+        '<button type="button" class="holiday-btn" id="holiday-snow-btn"></button>';
+      document.body.appendChild(dock);
+
+      document.getElementById('holiday-music-btn').addEventListener('click', function () {
+        unbindUnlock();
+        if (musicPlaying) {
+          musicWanted = false;
+          store.set('nems-music', 'off');
+          stopMusic();
+        } else {
+          musicWanted = true;
+          store.set('nems-music', 'on');
+          startMusic(false);
+        }
+      });
+
+      document.getElementById('holiday-snow-btn').addEventListener('click', function () {
+        snowOn = !snowOn;
+        store.set('nems-snow', snowOn ? 'on' : 'off');
+        if (snowOn) startSnow(); else stopSnow();
+        updateLabels();
+      });
+
+      updateLabels();
+    }
+
+    function init() {
+      mountDock();
+      if (snowOn) startSnow();
+      if (musicWanted) {
+        startMusic(true);
+        bindUnlockOnce();
+      }
+    }
+
+    return { init: init, updateLabels: updateLabels };
+  })();
+
   applyLangAttrs();
   render();
+  holiday.init();
 })();
