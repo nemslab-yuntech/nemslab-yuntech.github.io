@@ -1,0 +1,427 @@
+[
+  {
+    "year": 2026,
+    "type": "article",
+    "title": "Numerical study on heat transfer enhancement of staggered half-circle tube bank with forward-mounted splitter plates",
+    "authors": "Duc-Thuan Phung, Van-Phung Mai",
+    "journal": "International Journal of Thermal Sciences",
+    "volume": "229",
+    "article": "111138",
+    "doi": "10.1016/j.ijthermalsci.2026.111138",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "heat transfer & cloaking"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2026,
+    "type": "article",
+    "title": "Molecular dynamics simulations of hydrogen diffusion characteristics in metal hydride storage using polycrystalline vanadium",
+    "authors": "Van-Phung Mai, Yen-Yu Liao, Shih-Ying Chang",
+    "journal": "Journal of Energy Storage",
+    "volume": "170",
+    "article": "122912",
+    "doi": "10.1016/j.est.2026.122912",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "hydrogen storage"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2026,
+    "type": "article",
+    "title": "Two-dimensional nanoporous metal-organic framework with seaweed nanofibers for salinity-gradient energy harvesting",
+    "authors": "Van-Phung Mai, Jun-Hong Guo, Hong-Sheng Su, Cong-Minh Hoang, Shao-Wei Chen, Feng-Ting Wu",
+    "journal": "Journal of Environmental Chemical Engineering",
+    "volume": "14",
+    "article": "123674",
+    "doi": "10.1016/j.jece.2026.123674",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "osmotic energy"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2026,
+    "type": "article",
+    "title": "CFD-based aerodynamic analysis of wavy-surface ellipsoidal seed capsules launched from an unmanned aerial vehicle-based forest-planting system",
+    "authors": "Duc-Thuan Phung, Thang-Quyet Phung, Van-Thuong Nguyen, Van-Phung Mai, Huy-Tien Bui",
+    "journal": "Results in Engineering",
+    "volume": "31",
+    "article": "111426",
+    "doi": "10.1016/j.rineng.2026.111426",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "aerodynamics"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2026,
+    "type": "article",
+    "title": "Carbon black–oyster shell powder membrane for high-stability water evaporation electricity generation",
+    "authors": "Ruey-Jen Yang, Feng-Ting Wu, Jun-Hong Guo, Cong-Minh Hoang, Van-Phung Mai",
+    "journal": "Sustainable Materials and Technologies",
+    "volume": "48",
+    "article": "e02032",
+    "doi": "10.1016/j.susmat.2026.e02032",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "evaporation & capillary power"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2026,
+    "type": "article",
+    "title": "Porous substrate approach for improved salinity power generation in scalable osmotic energy conversion",
+    "authors": "Van-Phung Mai, Jun-Hong Guo, Cong-Minh Hoang",
+    "journal": "Desalination",
+    "volume": "629",
+    "article": "120163",
+    "doi": "10.1016/j.desal.2026.120163",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "osmotic energy"
+    ],
+    "representative": true
+  },
+  {
+    "year": 2026,
+    "type": "article",
+    "title": "Pore-group density and thermal gradients coupling influence on improving ion transport in salinity power generation",
+    "authors": "Cong-Minh Hoang, Jun-Hong Guo, Shao-Wei Chen, Van-Phung Mai",
+    "journal": "Journal of Membrane Science",
+    "volume": "749",
+    "article": "125401",
+    "doi": "10.1016/j.memsci.2026.125401",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "osmotic energy"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2026,
+    "type": "article",
+    "title": "A Combined Numerical and Experimental Analysis of Nanofiber Effects on Ion Transport in Nanoporous Composite Membranes",
+    "authors": "Van Phung Mai, Jun Hong Guo, Hong Seng Su",
+    "journal": "Key Engineering Materials",
+    "volume": "1044",
+    "article": "101-109",
+    "doi": "10.4028/p-u8dgfz",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "osmotic energy"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2026,
+    "type": "article",
+    "title": "Oxygen plasma treatment of carbon black-coated fabric for enhanced evaporation-driven electrokinetic power generation",
+    "authors": "Van-Phung Mai, Ruey-Jen Yang, Wei-Hao Huang, Bo-Zhou Su, Jie-Xuan Lee, Chih-Chang Chang",
+    "journal": "Journal of the Taiwan Institute of Chemical Engineers",
+    "volume": "179",
+    "article": "106465",
+    "doi": "10.1016/j.jtice.2025.106465",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "evaporation & capillary power"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2026,
+    "type": "article",
+    "title": "Optimization of two-dimensional nanoporous membranes via surface–space charge synergy for superior osmotic energy harvesting",
+    "authors": "Cong-Minh Hoang, Van-Phung Mai",
+    "journal": "Desalination",
+    "volume": "622",
+    "article": "119789",
+    "doi": "10.1016/j.desal.2025.119789",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "osmotic energy"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2024,
+    "type": "article",
+    "title": "Two-dimensional metal–organic framework nanocomposite membranes with shortened ion pathways for enhanced salinity gradient power harvesting",
+    "authors": "Van-Phung Mai, Amalia Rizki Fauziah, Chuan-Ru Gu, Zhen-Jie Yang, Kevin C.-W. Wu, Li-Hsien Yeh, Ruey-Jen Yang",
+    "journal": "Chemical Engineering Journal",
+    "volume": "484",
+    "article": "149649",
+    "doi": "10.1016/j.cej.2024.149649",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "osmotic energy"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2023,
+    "type": "article",
+    "title": "Human whole-brain models of cerebral blood flow and oxygen transport",
+    "authors": "Stephen Payne, Van-Phung Mai",
+    "journal": "Brain Multiphysics",
+    "volume": "5",
+    "article": "100083",
+    "doi": "10.1016/j.brain.2023.100083",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "biomedical modelling"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2023,
+    "type": "article",
+    "title": "Composite GO@Silk membrane for capillary-driven energy conversion",
+    "authors": "Van-Phung Mai, Wei-Hao Huang, Yong-Lin Chang, Ruey-Jen Yang",
+    "journal": "Journal of Membrane Science",
+    "volume": "671",
+    "article": "121403",
+    "doi": "10.1016/j.memsci.2023.121403",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "evaporation & capillary power"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2022,
+    "type": "article",
+    "title": "Enhanced-performance droplet-triboelectric nanogenerators with composite polymer films and electrowetting-assisted charge injection",
+    "authors": "Van-Phung Mai, Tsung-Yu Lee, Ruey-Jen Yang",
+    "journal": "Energy",
+    "volume": "260",
+    "article": "125173",
+    "doi": "10.1016/j.energy.2022.125173",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "droplet energy harvesting"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2022,
+    "type": "article",
+    "title": "Charge Regulation and pH Effects on Thermo-Osmotic Conversion",
+    "authors": "Van-Phung Mai, Wei-Hao Huang, Ruey-Jen Yang",
+    "journal": "Nanomaterials",
+    "volume": "12",
+    "article": "2774",
+    "doi": "10.3390/nano12162774",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "osmotic energy"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2022,
+    "type": "article",
+    "title": "Analytical solution of cloaking in creeping flow inside composite porous media with simultaneous heat transfer",
+    "authors": "Woon-Shing Yeung, Fu-Sui Hung, Van-Phung Mai, Ruey-Jen Yang",
+    "journal": "Journal of Mechanics",
+    "volume": "38",
+    "article": "390-396",
+    "doi": "10.1093/jom/ufac029",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "heat transfer & cloaking"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2021,
+    "type": "article",
+    "title": "Enhancing Ion Transport through Nanopores in Membranes for Salinity Gradient Power Generation",
+    "authors": "Van-Phung Mai, Wei-Hao Huang, Ruey-Jen Yang",
+    "journal": "ACS ES&T Engineering",
+    "volume": "1",
+    "article": "1725-1752",
+    "doi": "10.1021/acsestengg.1c00309",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "osmotic energy"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2021,
+    "type": "article",
+    "title": "A Microfluidic Aptamer-Based Sensor for Detection of Mercury(II) and Lead(II) Ions in Water",
+    "authors": "Wei-Hao Huang, Van-Phung Mai, Ruo-Yin Wu, Ko-Li Yeh, Ruey-Jen Yang",
+    "journal": "Micromachines",
+    "volume": "12",
+    "article": "1283",
+    "doi": "10.3390/mi12111283",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "microfluidics & sensing"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2021,
+    "type": "article",
+    "title": "Experimental investigation into energy harvesting of NaCl droplet flow over graphene supported by silicon dioxide",
+    "authors": "Chih-Chang Chang, Wei-Hao Huang, Van-Phung Mai, Jia-Shiuan Tsai, Ruey-Jen Yang",
+    "journal": "Energy",
+    "volume": "229",
+    "article": "120715",
+    "doi": "10.1016/j.energy.2021.120715",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "droplet energy harvesting"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2020,
+    "type": "article",
+    "title": "Boosting power generation from salinity gradient on high-density nanoporous membrane using thermal effect",
+    "authors": "Van-Phung Mai, Ruey-Jen Yang",
+    "journal": "Applied Energy",
+    "volume": "274",
+    "article": "115294",
+    "doi": "10.1016/j.apenergy.2020.115294",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "osmotic energy"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2020,
+    "type": "article",
+    "title": "Cloaking: Controlling Thermal and Hydrodynamic Fields Simultaneously",
+    "authors": "Woon-Shing Yeung, Van-Phung Mai, Ruey-Jen Yang",
+    "journal": "Physical Review Applied",
+    "volume": "13",
+    "article": "064030",
+    "doi": "10.1103/physrevapplied.13.064030",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "heat transfer & cloaking"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2020,
+    "type": "article",
+    "title": "Active control of salinity-based power generation in nanopores using thermal and pH effects",
+    "authors": "Van-Phung Mai, Ruey-Jen Yang",
+    "journal": "RSC Advances",
+    "volume": "10",
+    "article": "18624-18631",
+    "doi": "10.1039/d0ra02329a",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "osmotic energy"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2020,
+    "type": "article",
+    "title": "Effects of electrode placement position and tilt angles of a platform on voltage induced by NaCl electrolyte flowing over graphene wafer",
+    "authors": "Yu-Yuan Sun, Van-Phung Mai, Ruey-Jen Yang",
+    "journal": "Applied Energy",
+    "volume": "261",
+    "article": "114435",
+    "doi": "10.1016/j.apenergy.2019.114435",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "droplet energy harvesting"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2020,
+    "type": "article",
+    "title": "On the aerodynamic flow around a cyclist model at the hoods position",
+    "authors": "Jiun-Jih Miau, Shang-Ru Li, Zong-Xiu Tsai, Mai Van Phung, San-Yi Lin",
+    "journal": "Journal of Visualization",
+    "volume": "23",
+    "article": "35-47",
+    "doi": "10.1007/s12650-019-00604-2",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "aerodynamics"
+    ],
+    "representative": false
+  },
+  {
+    "year": 2019,
+    "type": "article",
+    "title": "Porosity estimation using electric current measurements for paper-based microfluidics",
+    "authors": "Van-Phung Mai, Cheng-Hao Ku, Ruey-Jen Yang",
+    "journal": "Microfluidics and Nanofluidics",
+    "volume": "23",
+    "article": "59",
+    "doi": "10.1007/s10404-019-2226-x",
+    "url": "",
+    "thumbnail": "",
+    "abstract": "",
+    "tags": [
+      "microfluidics & sensing"
+    ],
+    "representative": false
+  }
+]

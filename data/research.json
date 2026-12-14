@@ -1,0 +1,204 @@
+{
+  "headline": {"en": "Ion transport.\nEnergy conversion.", "zh": "離子傳輸。\n能源轉換。"},
+  "intro": {
+    "en": "NEMS Lab studies how ions and fluids move through nanoscale channels and porous materials, and uses that understanding to build clean-energy devices. We combine multiphysics and molecular simulation with membrane fabrication and electrochemical testing. Our work follows these research lines:",
+    "zh": "NEMS Lab 研究離子與流體如何在奈米通道與多孔材料中傳輸，並據此開發潔淨能源元件。我們結合多物理場與分子模擬、薄膜製備及電化學量測，研究方向如下："
+  },
+  "lines": [
+    {
+      "id": "porous-membranes",
+      "navLabel": {"en": "Membranes", "zh": "薄膜"},
+      "icon": "membrane",
+      "title": { "en": "Porous membranes for osmotic (blue) energy", "zh": "用於滲透能（藍色能源）轉換的多孔薄膜" },
+      "graphicalAbstract": {
+        "doi": "10.1016/j.desal.2026.120163",
+        "caption": { "en": "Related paper: porous substrates for salinity-gradient power", "zh": "相關論文：用於鹽差發電的多孔基材" },
+        "src": "/assets/img/research/porous-substrate-salinity-power.jpg",
+        "width": 1285,
+        "height": 996,
+        "alt": {
+          "en": "A nanoporous membrane rests on a perforated substrate. Plots compare power density with and without space charge, and current for one hole versus a 25-hole array.",
+          "zh": "奈米多孔薄膜由帶孔基材支撐。圖中比較有無空間電荷時的功率密度，以及單孔與 25 孔陣列的電流。"
+        }
+      },
+      "summary": {
+        "en": "Ion-selective membranes that convert the salinity difference between seawater and river water into electricity.",
+        "zh": "以離子選擇性薄膜，將海水與河水之間的鹽度差轉換為電能。"
+      }
+    },
+    {
+      "id": "nanomaterials",
+      "navLabel": {"en": "Nanomaterials", "zh": "奈米材料"},
+      "icon": "nano",
+      "title": { "en": "Functional and waste-derived nanomaterials", "zh": "功能性與廢棄物衍生奈米材料" },
+      "summary": {
+        "en": "Two-dimensional metal–organic frameworks (MOFs), natural nanofibers such as silk and seaweed, and materials made from waste such as oyster shell.",
+        "zh": "二維金屬有機框架（MOF）、蠶絲與海藻等天然奈米纖維，以及牡蠣殼等廢棄物再利用材料。"
+      }
+    },
+    {
+      "id": "energy-conversion",
+      "navLabel": {"en": "Energy conversion", "zh": "能源轉換"},
+      "icon": "bolt",
+      "title": { "en": "Sustainable energy conversion", "zh": "永續能源轉換" },
+      "summary": {
+        "en": "Self-powered generators that produce electricity from water evaporation and ambient moisture.",
+        "zh": "利用水蒸發與環境濕氣產生電能的自供電發電元件。"
+      }
+    },
+    {
+      "id": "hydrogen-storage",
+      "navLabel": {"en": "Hydrogen", "zh": "儲氫"},
+      "icon": "h2",
+      "title": { "en": "Hydrogen diffusion for solid-state storage", "zh": "固態儲氫材料中的氫擴散" },
+      "summary": {
+        "en": "Modeling hydrogen diffusion in materials for solid-state hydrogen storage.",
+        "zh": "模擬氫在材料中的擴散行為，應用於固態儲氫。"
+      }
+    },
+    {
+      "id": "nanofluidics",
+      "navLabel": {"en": "Nanofluidics", "zh": "奈米流體"},
+      "icon": "flow",
+      "title": { "en": "Nanofluidics and thermal-fluid transport", "zh": "奈米流體與熱流傳輸" },
+      "summary": {
+        "en": "Electrokinetic phenomena and ion transport in nanochannels, together with heat and fluid transport in energy systems.",
+        "zh": "奈米通道中的電動力現象與離子傳輸，以及能源系統中的熱傳與流體傳輸。"
+      }
+    }
+  ],
+  "overviewImage": "",
+  "closing": {
+    "en": "The same simulation and fabrication methods carry over to other membrane and energy devices, so the research lines support one another.",
+    "zh": "相同的模擬與製程方法亦可延伸至其他薄膜與能源元件，各研究方向彼此相輔相成。"
+  },
+  "projects": [
+    {
+      "line": "porous-membranes",
+      "status": "current",
+      "title": { "en": "2D MOF and natural-nanofiber membranes for osmotic energy", "zh": "二維 MOF 與天然奈米纖維滲透能薄膜" },
+      "graphicalAbstract": {
+        "doi": "10.1016/j.jece.2026.123674",
+        "caption": { "en": "Paper: seaweed nanofiber and MOF membranes for salinity-gradient power", "zh": "論文：用於鹽差發電的海藻奈米纖維與金屬有機框架薄膜" },
+        "src": "/assets/img/research/seaweed-mof-membrane.jpg",
+        "width": 1337,
+        "height": 1029,
+        "alt": {
+          "en": "A seaweed nanofiber and Cu-TCPP membrane separates seawater and river water. Arrows trace low-resistance ion pathways through its layers.",
+          "zh": "海藻奈米纖維與 Cu-TCPP 組成的薄膜隔開海水與河水。箭頭標示離子穿過膜層的低阻力路徑。"
+        }
+      },
+      "tag": "",
+      "images": [],
+      "members": [],
+      "alumni": [],
+      "details": [
+        {
+          "en": "We combine two-dimensional metal–organic frameworks with natural nanofibers to build ion-selective membranes for salinity-gradient power. Under 500-fold salinity gradients, our membranes have reached 29.5 W/m² with silk and 83.8 W/m² with seaweed.",
+          "zh": "結合二維金屬有機框架與天然奈米纖維，製備用於鹽差發電的離子選擇性薄膜。在 500 倍鹽度梯度下，蠶絲薄膜功率密度達 29.5 W/m²，海藻薄膜達 83.8 W/m²。"
+        }
+      ]
+    },
+    {
+      "line": "energy-conversion",
+      "status": "current",
+      "title": { "en": "Waste oyster-shell generators", "zh": "廢棄牡蠣殼發電元件" },
+      "graphicalAbstract": {
+        "doi": "10.1016/j.susmat.2026.e02032",
+        "caption": { "en": "Paper: electricity from water evaporation using carbon black and oyster shell powder", "zh": "論文：以碳黑與牡蠣殼粉末薄膜進行水蒸發發電" },
+        "src": "/assets/img/research/oyster-shell-evaporation.jpg",
+        "width": 1368,
+        "height": 774,
+        "alt": {
+          "en": "Water moves through a carbon black and oyster shell powder membrane by capillary flow and evaporates. A plot compares current over time for the composite membrane and carbon black alone.",
+          "zh": "水在碳黑與牡蠣殼粉末薄膜中藉由毛細作用流動並蒸發。曲線圖比較複合薄膜與單用碳黑時的電流隨時間變化。"
+        }
+      },
+      "tag": "",
+      "images": [],
+      "members": [],
+      "alumni": [],
+      "details": [
+        {
+          "en": "We turn waste oyster shell and carbon black into self-powered generators that harvest electricity from water. One device delivered 0.81 V and 0.22 mA.",
+          "zh": "以廢棄牡蠣殼與碳黑製作自供電發電元件，從水中擷取電能，其中一組元件輸出 0.81 V、0.22 mA。"
+        }
+      ]
+    },
+    {
+      "line": "hydrogen-storage",
+      "status": "current",
+      "title": { "en": "Hydrogen diffusion modeling", "zh": "氫擴散模擬" },
+      "graphicalAbstract": {
+        "doi": "10.1016/j.est.2026.122912",
+        "caption": { "en": "Paper: hydrogen diffusion in polycrystalline vanadium", "zh": "論文：氫在多晶釩中的擴散" },
+        "src": "/assets/img/research/vanadium-hydrogen-diffusion.jpg",
+        "width": 1349,
+        "height": 687,
+        "alt": {
+          "en": "Hydrogen enters vanadium grains and is released on heating. The plot compares diffusion coefficients at different temperatures and grain sizes.",
+          "zh": "氫進入釩晶粒後，加熱時釋出。圖中比較不同溫度與晶粒尺寸下的氫擴散係數。"
+        }
+      },
+      "tag": "",
+      "images": [],
+      "members": [],
+      "alumni": [],
+      "details": [
+        {
+          "en": "We model how hydrogen diffuses through materials to support solid-state hydrogen storage.",
+          "zh": "模擬氫在材料中的擴散行為，以支援固態儲氫研究。"
+        }
+      ]
+    },
+    {
+      "line": "nanofluidics",
+      "status": "current",
+      "title": { "en": "Ion transport in nanochannels", "zh": "奈米通道離子傳輸" },
+      "tag": "",
+      "images": [],
+      "members": [],
+      "alumni": [],
+      "details": [
+        {
+          "en": "Using COMSOL multiphysics (Poisson–Nernst–Planck and Navier–Stokes) and molecular simulation (GROMACS, LAMMPS), we study electrokinetic phenomena and ion transport in nanochannels.",
+          "zh": "以 COMSOL 多物理場（Poisson–Nernst–Planck 與 Navier–Stokes）及分子模擬（GROMACS、LAMMPS），研究奈米通道中的電動力現象與離子傳輸。"
+        }
+      ]
+    }
+  ],
+  "methods": [
+    {
+      "en": "Multiphysics simulation: COMSOL (Poisson–Nernst–Planck / Navier–Stokes), CFD, Python and finite-element methods",
+      "zh": "多物理場模擬：COMSOL（Poisson–Nernst–Planck／Navier–Stokes）、CFD、Python 與有限元素法"
+    },
+    {
+      "en": "Molecular simulation: GROMACS and LAMMPS",
+      "zh": "分子模擬：GROMACS 與 LAMMPS"
+    },
+    {
+      "en": "Experiments: membrane fabrication and electrochemical testing",
+      "zh": "實驗：薄膜製備與電化學量測"
+    }
+  ],
+  "funding": [
+    {
+      "agency": { "en": "National Science and Technology Council (NSTC), Taiwan", "zh": "國家科學及技術委員會（國科會）" },
+      "id": "113-2222-E-224-002-MY2",
+      "role": { "en": "Principal Investigator", "zh": "計畫主持人" }
+    },
+    {
+      "agency": { "en": "National Science and Technology Council (NSTC), Taiwan", "zh": "國家科學及技術委員會（國科會）" },
+      "id": "115-2221-E-224-083-MY2",
+      "role": { "en": "Principal Investigator", "zh": "計畫主持人" }
+    }
+  ],
+  "collaborators": [
+    { "name": { "en": "Prof. Ruey-Jen Yang", "zh": "楊瑞珍 教授" }, "affiliation": { "en": "National Cheng Kung University", "zh": "國立成功大學" } },
+    { "name": { "en": "Prof. Chih-Chang Chang", "zh": "Prof. Chih-Chang Chang" }, "affiliation": { "en": "National Cheng Kung University", "zh": "國立成功大學" } },
+    { "name": { "en": "Prof. Li-Hsien Yeh", "zh": "Prof. Li-Hsien Yeh" }, "affiliation": { "en": "National Taiwan University of Science and Technology", "zh": "國立臺灣科技大學" } },
+    { "name": { "en": "Prof. Shih-Ying Chang", "zh": "張世穎 教授" }, "affiliation": { "en": "National Yunlin University of Science and Technology", "zh": "國立雲林科技大學" } },
+    { "name": { "en": "Prof. Stephen J. Payne", "zh": "Prof. Stephen J. Payne" }, "affiliation": { "en": "University of Bristol", "zh": "英國布里斯托大學" } },
+    { "name": { "en": "Prof. Kevin C.-W. Wu", "zh": "Prof. Kevin C.-W. Wu" }, "affiliation": { "en": "", "zh": "" } }
+  ]
+}

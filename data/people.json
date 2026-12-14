@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "name": "Van-Phung Mai",
+      "name_zh": "梅文逢",
+      "group": "pi",
+      "country": "VN",
+      "title": { "en": "Assistant Professor · Principal Investigator", "zh": "助理教授・實驗室主持人" },
+      "department": { "en": "Department of Mechanical Engineering, YunTech", "zh": "國立雲林科技大學 機械工程系" },
+      "photo": "",
+      "start": "2024-02",
+      "end": "",
+      "project": { "en": "Nanofluidics, osmotic (blue) energy, self-powered generators, hydrogen diffusion", "zh": "奈米流體、滲透能（藍色能源）、自供電發電元件、氫擴散" },
+      "cosupervisor": "",
+      "education": [],
+      "courses": [
+        { "en": "Physical Metallurgy", "zh": "物理冶金" },
+        { "en": "Plasticity", "zh": "塑性學" },
+        { "en": "Engineering Materials I & II", "zh": "工程材料（一）（二）" },
+        { "en": "Smart Materials", "zh": "智慧材料" },
+        { "en": "English-taught (EMI) master's electives", "zh": "全英語授課（EMI）碩士班選修" }
+      ],
+      "links": {
+        "email": "maivp@yuntech.edu.tw",
+        "orcid": "https://orcid.org/0000-0002-5756-0274",
+        "scholar": "https://scholar.google.com.tw/citations?user=voPgUkQAAAAJ&hl=en",
+        "linkedin": "",
+        "github": "",
+        "website": ""
+      }
+    }
+  ],
+  "alumniNote": {
+    "en": "Five master's students graduated from NEMS Lab in June–July 2026.",
+    "zh": "2026 年 6–7 月共有五位碩士生畢業。"
+  },
+  "achievements": [
+    { "en": "Bronze award, 11th Green Life Creative Design Competition (綠色生活創意設計大賽), December 2026", "zh": "第 11 屆綠色生活創意設計大賽 銅牌（2026 年 12 月）" },
+    { "en": "1st prize, IMechE Taiwan heat, August 2026", "zh": "IMechE 台灣區賽 第一名（2026 年 8 月）" },
+    { "en": "Best Paper Award, ISME 2026", "zh": "ISME 2026 最佳論文獎" },
+    { "en": "Honorable Mention (佳作), 114 實務專題競賽 (2025)", "zh": "114 年實務專題競賽 佳作" },
+    { "en": "Eight undergraduate students have held NSTC undergraduate research projects (大專生研究計畫).", "zh": "已有八位大學部學生獲國科會大專學生研究計畫補助。" }
+  ]
+}

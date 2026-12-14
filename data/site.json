@@ -1,0 +1,73 @@
+{
+  "shortName": "NEMS Lab",
+  "name": {
+    "en": "NanoEnergy & Molecular Separation Lab",
+    "zh": "奈米能源與分子分離實驗室"
+  },
+  "department": {
+    "en": "Department of Mechanical Engineering",
+    "zh": "機械工程系"
+  },
+  "university": {
+    "en": "National Yunlin University of Science and Technology (YunTech)",
+    "zh": "國立雲林科技大學"
+  },
+  "tagline": {
+    "en": "Harvesting clean energy at the nanoscale",
+    "zh": "從奈米尺度擷取潔淨能源"
+  },
+  "about": {
+    "en": "We study nanofluidics and electrokinetic phenomena to harvest clean energy, from osmotic (blue) energy across ion-selective membranes to self-powered water-evaporation and moisture-electric generators. Our work combines multiphysics simulation with membrane fabrication and electrochemical testing.",
+    "zh": "本實驗室研究奈米流體與電動力現象，並將其應用於潔淨能源擷取，涵蓋以離子選擇性薄膜擷取滲透能（藍色能源），以及自供電的水蒸發與濕氣發電元件。研究結合多物理場模擬、薄膜製備與電化學量測。"
+  },
+  "stats": [
+    {
+      "value": "25",
+      "label": {
+        "en": "peer-reviewed articles",
+        "zh": "篇期刊論文"
+      }
+    },
+    {
+      "value": "11",
+      "label": {
+        "en": "h-index (Google Scholar)",
+        "zh": "h 指數（Google Scholar）"
+      }
+    },
+    {
+      "value": "452",
+      "label": {
+        "en": "citations (Google Scholar)",
+        "zh": "總引用次數（Google Scholar）"
+      }
+    }
+  ],
+  "statsAsOf": {
+    "en": "As of December 2026",
+    "zh": "統計至 2026 年 12 月"
+  },
+  "links": {
+    "orcid": "https://orcid.org/0000-0002-5756-0274",
+    "scholar": "https://scholar.google.com.tw/citations?user=voPgUkQAAAAJ&hl=en"
+  },
+  "contact": {
+    "person": {
+      "en": "Prof. Van-Phung Mai",
+      "zh": "梅文逢 助理教授"
+    },
+    "email": "maivp@yuntech.edu.tw",
+    "phone": "+886-5-534-2601 ext. 4129",
+    "phoneLink": "tel:+88655342601,4129",
+    "address": {
+      "en": "Department of Mechanical Engineering, National Yunlin University of Science and Technology, No. 123, Sec. 3, University Rd., Douliu, Yunlin 640301, Taiwan",
+      "zh": "640301 雲林縣斗六市大學路三段123號 國立雲林科技大學 機械工程系"
+    },
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=National+Yunlin+University+of+Science+and+Technology"
+  },
+  "highlightAuthors": [
+    "Van-Phung Mai",
+    "Van Phung Mai",
+    "Mai Van Phung"
+  ]
+}
