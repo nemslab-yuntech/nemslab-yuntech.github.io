@@ -209,19 +209,16 @@ body[data-page="notfound"] .page-head .lead { max-width: 100%; }
   .section-head { margin-bottom: 1.75rem; }
 }
 
-/* ---------- Home: about + stats ---------- */
+/* ---------- Home: about + group photo ---------- */
 .about { display: grid; gap: 4rem; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: center; }
 .about p { max-width: 42rem; color: var(--muted); }
 .about .lead { font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.5; }
 .about .lead strong { color: var(--text); font-weight: 500; }
 .about p + p { margin-top: 1.25rem; }
-.stat-box { background: var(--surface-2); border-radius: var(--radius); padding: 2rem; }
-.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 0 0 1.5rem; padding: 0; list-style: none; }
-.stats strong { display: block; font-size: clamp(2rem, 3vw, 3rem); font-weight: 600; line-height: 1.2; letter-spacing: -.04em; color: var(--text); }
-.stats span { font-size: .88rem; color: var(--muted); }
-.asof { font-size: .8rem; margin: 0; color: var(--muted); }
+.home-photo { margin: 0; min-width: 0; }
+.home-photo img { width: 100%; height: auto; border-radius: var(--radius); }
+.home-photo figcaption { margin-top: .75rem; font-size: .9rem; color: var(--muted); }
 @media (max-width: 60rem) { .about { grid-template-columns: minmax(0, 1fr); gap: 2rem; } }
-@media (max-width: 24rem) { .stat-box { padding: 1.25rem; } }
 
 /* ---------- Home research directions ---------- */
 .lines-overview { list-style: none; margin: 0; padding: 0; display: grid; gap: 0 3rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }

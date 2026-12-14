@@ -20,6 +20,19 @@
     "en": "We study nanofluidics and electrokinetic phenomena to harvest clean energy, from osmotic (blue) energy across ion-selective membranes to self-powered water-evaporation and moisture-electric generators. Our work combines multiphysics simulation with membrane fabrication and electrochemical testing.",
     "zh": "本實驗室研究奈米流體與電動力現象，並將其應用於潔淨能源擷取，涵蓋以離子選擇性薄膜擷取滲透能（藍色能源），以及自供電的水蒸發與濕氣發電元件。研究結合多物理場模擬、薄膜製備與電化學量測。"
   },
+  "homepagePhoto": {
+    "src": "/assets/img/gallery/end-year-party.jpg",
+    "width": 1600,
+    "height": 1200,
+    "alt": {
+      "en": "Group gathered around a restaurant table at the end-year party.",
+      "zh": "年終聚餐時，大家圍坐在餐廳的桌旁合影。"
+    },
+    "caption": {
+      "en": "End-year party",
+      "zh": "年終聚餐"
+    }
+  },
   "stats": [
     {
       "value": "25",

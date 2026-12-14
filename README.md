@@ -15,7 +15,7 @@ The site is plain HTML, CSS and JavaScript. There is **nothing to install and no
 | Research lines, projects, methods, funding, collaborators (Research page) | `data/research.json` |
 | Photo albums (Group Pictures page) | `data/gallery.json` |
 | News and events (News page) | `data/news.json` |
-| Lab name, home-page text, statistics, contact details | `data/site.json` |
+| Lab name, home-page text, group photo, stored statistics, contact details | `data/site.json` |
 | Member photos | `assets/img/people/` |
 | Project, news, paper and album images | `assets/img/research/`, `assets/img/news/`, `assets/img/pubs/`, `assets/img/gallery/` (create the folder the first time) |
 | Menu labels, page headings, button text (both languages) | the `UI` block at the top of `assets/js/main.js` |
@@ -209,6 +209,8 @@ Then open http://localhost:8000. Press `Ctrl + C` in the terminal to stop the se
 ---
 
 ## How the site works
+
+- `data/site.json → homepagePhoto` sets the homepage group photo, pixel dimensions, bilingual alt text and caption. The end-year party photo replaces the visible metrics panel. Stored statistics remain in `site.json` for reference. Publish student photographs only with written consent.
 
 - All pages share an Apple-inspired design with the existing system sans fonts, light/dark palettes, generous spacing and a responsive navigation menu. The menu collapses at 1024 px. Keep content in the JSON files and UI/layout in `assets/js/main.js` and `assets/css/style.css`. Publication topic labels are translated in the UI while their stored tag keys remain stable.
 

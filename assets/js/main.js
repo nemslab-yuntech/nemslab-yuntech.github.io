@@ -408,9 +408,12 @@
       needs: ['site', 'research', 'news'],
       render: function () {
         var s = data.site;
-        var stats = (s.stats || []).map(function (x) {
-          return '<li><strong>' + esc(x.value) + '</strong><span>' + esc(tr(x.label)) + '</span></li>';
-        }).join('');
+        var photo = s.homepagePhoto;
+        var photoUrl = photo && safeUrl(photo.src);
+        var groupPhoto = photoUrl ? '<figure class="home-photo"><img src="' + photoUrl +
+          '" alt="' + esc(tr(photo.alt)) + '" width="' + esc(photo.width) + '" height="' + esc(photo.height) +
+          '" loading="lazy" decoding="async">' +
+          (tr(photo.caption) ? '<figcaption>' + esc(tr(photo.caption)) + '</figcaption>' : '') + '</figure>' : '';
         var news = data.news.slice().sort(byDateDesc).slice(0, 3).map(newsRow).join('');
         return '<section class="hero"><div class="wrap">' +
             '<h1>' + (lang === 'zh' ? esc(tr(s.name)).replace('與', '與<wbr>') : esc(tr(s.name))) + '</h1>' +
@@ -422,7 +425,7 @@
               '<p class="lead"><strong>' + esc(tr(s.tagline)) + '.</strong></p><p>' + esc(tr(s.about)) + '</p>' +
               '<p class="btn-row"><a class="btn" href="/team.html">' + esc(ui('home.team')) + '</a>' +
               '<a class="btn outline" href="/contact.html">' + esc(ui('home.contact')) + '</a></p></div>' +
-            (stats ? '<aside class="stat-box"><ul class="stats">' + stats + '</ul><p class="asof">' + esc(tr(s.statsAsOf)) + '</p></aside>' : '') +
+            groupPhoto +
           '</div></section>' +
           '<section class="section"><div class="wrap">' +
             '<div class="section-head"><h2>' + esc(ui('home.lines')) + '</h2><a href="/research.html">' + esc(ui('home.allResearch')) + '</a></div>' +
